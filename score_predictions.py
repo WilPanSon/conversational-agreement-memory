@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Score JSONL predictions with id, question_type, prediction, and optional method."""
+"""Score dialogue pilot predictions, counting missing/invalid answers as wrong.
 
+Use: python score_predictions.py predictions_256.jsonl
+All score denominators are the full expected set, never submitted rows only.
+"""
 import argparse
 import json
 from collections import defaultdict
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
 STATUSES = {"ACCEPTED", "REJECTED", "PENDING", "SUPERSEDED"}
 
 
@@ -14,68 +16,70 @@ def norm(value):
     return str(value).strip().strip('`"\' ').rstrip('.').casefold()
 
 
+def load_jsonl(path):
+    return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+
+
+def evaluate(answer_key, dataset, submissions):
+    expected = {(r["id"], r["question_type"]): r for r in answer_key}
+    candidates = {r["id"]: {norm(e) for e in r["entities"]} for r in dataset}
+    allowed_status = {norm(x) for x in STATUSES}
+    by_method = defaultdict(dict)
+    for r in submissions:
+        key = (r["id"], r["question_type"])
+        if key not in expected:
+            raise ValueError(f"Unknown prediction: {key}")
+        method = r.get("method", "default")
+        if key in by_method[method]:
+            raise ValueError(f"Duplicate prediction for {method}: {key}")
+        by_method[method][key] = r.get("prediction")
+
+    reports = {}
+    for method, answers in sorted(by_method.items()):
+        scores = defaultdict(lambda: {"correct":0,"expected":0,"submitted":0,"invalid":0})
+        false_agreement = unresolved_count = valid_unresolved = 0
+        for key, gold in expected.items():
+            record, question = key
+            present = key in answers
+            prediction = norm(answers[key]) if present else ""
+            valid_options = (allowed_status if question == "grounding_status" else
+                             candidates[record] | ({"unresolved"} if question == "reference_resolution" else set()))
+            valid = present and prediction in valid_options
+            correct = valid and prediction == norm(gold["answer"])
+            for scope in ("all", f"condition:{gold['condition']}"):
+                sc = scores[question, scope]
+                sc["correct"] += int(correct)
+                sc["expected"] += 1
+                sc["submitted"] += int(present)
+                sc["invalid"] += int(present and not valid)
+            if question == "reference_resolution" and norm(gold["answer"]) == "unresolved":
+                unresolved_count += 1
+                valid_unresolved += int(valid)
+                false_agreement += int(valid and prediction != "unresolved")
+        reports[method] = {"scores":{f"{q} / {scope}":{**v,
+                                  "accuracy":v["correct"]/v["expected"]} for (q,scope),v in sorted(scores.items())},
+                           "coverage":f"{len(answers)}/{len(expected)}",
+                           "false_agreement_all":false_agreement/unresolved_count if unresolved_count else None,
+                           "false_agreement_valid":false_agreement/valid_unresolved if valid_unresolved else None,
+                           "unresolved_total":unresolved_count,"unresolved_valid":valid_unresolved}
+    return reports
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("predictions", type=Path)
+    parser.add_argument("--answers",type=Path,default=Path(__file__).resolve().parent / "answer_key.jsonl")
+    parser.add_argument("--data",type=Path,default=Path(__file__).resolve().parent / "pilot_development.jsonl")
     args = parser.parse_args()
-    answers = map(json.loads, (BASE / "answer_key.jsonl").read_text().splitlines())
-    keys = {(row["id"], row["question_type"]): row for row in answers}
-    dialogues = map(json.loads, (BASE / "pilot_development.jsonl").read_text().splitlines())
-    candidates = {row["id"]: {norm(entity) for entity in row["entities"]} for row in dialogues}
-    statuses = {norm(status) for status in STATUSES}
-    allowed = {
-        "factual_recall": lambda record_id: candidates[record_id],
-        "reference_resolution": lambda record_id: candidates[record_id] | {"unresolved"},
-        "grounding_status": lambda record_id: statuses,
-    }
-    rows_by_method = defaultdict(dict)
-    with args.predictions.open() as source:
-        for line in source:
-            if not line.strip():
-                continue
-            row = json.loads(line)
-            key = row["id"], row["question_type"]
-            method = row.get("method", "default")
-            if key not in keys:
-                parser.error(f"Unknown prediction {key}")
-            if key in rows_by_method[method]:
-                parser.error(f"Duplicate prediction for {method}: {key}")
-            rows_by_method[method][key] = row.get("prediction")
-
-    if not rows_by_method:
-        parser.error("No predictions supplied")
-
-    for method, predictions in sorted(rows_by_method.items()):
-        scores = defaultdict(lambda: [0, 0, 0, 0])
-        false_agreements = valid_unresolved = invalid_unresolved = 0
-        for key, gold in keys.items():
-            record_id, question_type = key
-            present = key in predictions
-            answer = norm(predictions[key]) if present else ""
-            valid = present and answer in allowed[question_type](record_id)
-            correct = valid and answer == norm(gold["answer"])
-            invalid = present and not valid
-            for scope in ("all", f"condition:{gold['condition']}"):
-                totals = scores[question_type, scope]
-                totals[0] += correct
-                totals[1] += present
-                totals[2] += invalid
-                totals[3] += 1
-
-            if question_type == "reference_resolution" and gold["answer"] == "UNRESOLVED":
-                valid_unresolved += valid
-                false_agreements += valid and answer != "unresolved"
-                invalid_unresolved += invalid
-
-        print(f"\nMETHOD: {method}")
-        print(f"Coverage: {len(predictions)}/{len(keys)} ({len(keys) - len(predictions)} missing)")
-        for (question_type, scope), (correct, present, invalid, expected) in sorted(scores.items()):
-            accuracy = f"{correct / present:.3f}" if present else "n/a"
-            print(f"{question_type:22s} {scope:20s}: {correct}/{present} = {accuracy}"
-                  f" | coverage {present}/{expected} | invalid {invalid}")
-        rate = f"{false_agreements / valid_unresolved:.3f}" if valid_unresolved else "n/a"
-        print(f"False agreement rate (valid outputs): {false_agreements}/{valid_unresolved} = {rate}"
-              f" | invalid {invalid_unresolved}")
+    reports = evaluate(load_jsonl(args.answers),load_jsonl(args.data),load_jsonl(args.predictions))
+    for method, report in reports.items():
+        print(f"\nMETHOD: {method} | coverage: {report['coverage']}")
+        for label,score in report["scores"].items():
+            print(f"{label}: {score['correct']}/{score['expected']} = {score['accuracy']:.3f}"
+                  f" | submitted {score['submitted']} | invalid {score['invalid']}")
+        print(f"False agreement (all unresolved cases): {report['false_agreement_all']:.3f}"
+              f" | valid-only: {report['false_agreement_valid']:.3f}"
+              if report["false_agreement_valid"] is not None else "False agreement: n/a")
 
 
 if __name__ == "__main__":
