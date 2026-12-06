@@ -1,0 +1,40 @@
+
+METHOD: grounding_prose_v2
+Coverage: 960/960 (0 missing)
+factual_recall         all                 : 156/320 = 0.487 | coverage 320/320 | invalid 6
+factual_recall         condition:accepted  : 48/80 = 0.600 | coverage 80/80 | invalid 1
+factual_recall         condition:rejected  : 29/80 = 0.362 | coverage 80/80 | invalid 2
+factual_recall         condition:revised   : 34/80 = 0.425 | coverage 80/80 | invalid 3
+factual_recall         condition:unresolved: 45/80 = 0.562 | coverage 80/80 | invalid 0
+grounding_status       all                 : 159/320 = 0.497 | coverage 320/320 | invalid 0
+grounding_status       condition:accepted  : 24/80 = 0.300 | coverage 80/80 | invalid 0
+grounding_status       condition:rejected  : 16/80 = 0.200 | coverage 80/80 | invalid 0
+grounding_status       condition:revised   : 50/80 = 0.625 | coverage 80/80 | invalid 0
+grounding_status       condition:unresolved: 69/80 = 0.863 | coverage 80/80 | invalid 0
+reference_resolution   all                 : 187/320 = 0.584 | coverage 320/320 | invalid 4
+reference_resolution   condition:accepted  : 24/80 = 0.300 | coverage 80/80 | invalid 2
+reference_resolution   condition:rejected  : 54/80 = 0.675 | coverage 80/80 | invalid 1
+reference_resolution   condition:revised   : 66/80 = 0.825 | coverage 80/80 | invalid 1
+reference_resolution   condition:unresolved: 43/80 = 0.537 | coverage 80/80 | invalid 0
+False agreement rate (all no-agreement cases): 62/160 = 0.388 | missing 0
+False agreement rate (valid outputs): 62/159 = 0.390 | invalid 1
+
+METHOD: predicted_state_v2
+Coverage: 960/960 (0 missing)
+factual_recall         all                 : 267/320 = 0.834 | coverage 320/320 | invalid 21
+factual_recall         condition:accepted  : 79/80 = 0.988 | coverage 80/80 | invalid 1
+factual_recall         condition:rejected  : 67/80 = 0.838 | coverage 80/80 | invalid 13
+factual_recall         condition:revised   : 48/80 = 0.600 | coverage 80/80 | invalid 0
+factual_recall         condition:unresolved: 73/80 = 0.912 | coverage 80/80 | invalid 7
+grounding_status       all                 : 269/320 = 0.841 | coverage 320/320 | invalid 6
+grounding_status       condition:accepted  : 62/80 = 0.775 | coverage 80/80 | invalid 1
+grounding_status       condition:rejected  : 80/80 = 1.000 | coverage 80/80 | invalid 0
+grounding_status       condition:revised   : 55/80 = 0.688 | coverage 80/80 | invalid 1
+grounding_status       condition:unresolved: 72/80 = 0.900 | coverage 80/80 | invalid 4
+reference_resolution   all                 : 268/320 = 0.838 | coverage 320/320 | invalid 0
+reference_resolution   condition:accepted  : 44/80 = 0.550 | coverage 80/80 | invalid 0
+reference_resolution   condition:rejected  : 79/80 = 0.988 | coverage 80/80 | invalid 0
+reference_resolution   condition:revised   : 67/80 = 0.838 | coverage 80/80 | invalid 0
+reference_resolution   condition:unresolved: 78/80 = 0.975 | coverage 80/80 | invalid 0
+False agreement rate (all no-agreement cases): 3/160 = 0.019 | missing 0
+False agreement rate (valid outputs): 3/160 = 0.019 | invalid 0

@@ -1,0 +1,960 @@
+{"id": "005a7cc692bb148f425e204b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "005a7cc692bb148f425e204b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "005a7cc692bb148f425e204b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "005ee4ff192fee681bc7dfc6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Intro"}
+{"id": "005ee4ff192fee681bc7dfc6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "005ee4ff192fee681bc7dfc6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "007d3d7eccb4f11eb3995291", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "007d3d7eccb4f11eb3995291", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "007d3d7eccb4f11eb3995291", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "0183b2be884d3a00d423eb27", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "0183b2be884d3a00d423eb27", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "0183b2be884d3a00d423eb27", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "029e2b4401e947703ab17f32", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "029e2b4401e947703ab17f32", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "029e2b4401e947703ab17f32", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "0376b9bee3b10aea59412ea5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Delta"}
+{"id": "0376b9bee3b10aea59412ea5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Delta"}
+{"id": "0376b9bee3b10aea59412ea5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "0483478e764ca442e0ef6f72", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "0483478e764ca442e0ef6f72", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "0483478e764ca442e0ef6f72", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "0666474eb7dfea8ef03245a4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "0666474eb7dfea8ef03245a4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "0666474eb7dfea8ef03245a4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "09d062dcf7f782fb71002db0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "09d062dcf7f782fb71002db0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "09d062dcf7f782fb71002db0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "0b847364ad0b89387a301216", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "0b847364ad0b89387a301216", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "0b847364ad0b89387a301216", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Approve"}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "0c8f0bebdedbc9c8f562027d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "0c8f0bebdedbc9c8f562027d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Volume"}
+{"id": "0c8f0bebdedbc9c8f562027d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "0e77f40a15487a18d84ed9ef", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "0e77f40a15487a18d84ed9ef", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "0e77f40a15487a18d84ed9ef", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "0e785d25fbde707fe64a5384", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "0e785d25fbde707fe64a5384", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "0e785d25fbde707fe64a5384", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "10a9497a1acd9400f173d25c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Intro"}
+{"id": "10a9497a1acd9400f173d25c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "10a9497a1acd9400f173d25c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "12d0fd473673a04d46cf586a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Small"}
+{"id": "12d0fd473673a04d46cf586a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Small"}
+{"id": "12d0fd473673a04d46cf586a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "12f3d33f28cc4c82f9282210", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Validation"}
+{"id": "12f3d33f28cc4c82f9282210", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "12f3d33f28cc4c82f9282210", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "1355efee25adbb806ad2bd01", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "1355efee25adbb806ad2bd01", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "1355efee25adbb806ad2bd01", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "13eb0a12a2ba7f54697f5a51", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "13eb0a12a2ba7f54697f5a51", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Notes"}
+{"id": "13eb0a12a2ba7f54697f5a51", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "145360483e2248edc06c0ba0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "145360483e2248edc06c0ba0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "145360483e2248edc06c0ba0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "156dbf35621c46fc6bd19f32", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "156dbf35621c46fc6bd19f32", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Violet"}
+{"id": "156dbf35621c46fc6bd19f32", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "18afd2042b3a03d1f0923f2d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "18afd2042b3a03d1f0923f2d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "18afd2042b3a03d1f0923f2d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "192f8cac7b097bb3b7598fdf", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "192f8cac7b097bb3b7598fdf", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "192f8cac7b097bb3b7598fdf", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "1a38117861c78d0f77fa809c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "1a38117861c78d0f77fa809c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "1a38117861c78d0f77fa809c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "1a9b67e82dffbcfb9a7638fb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "1a9b67e82dffbcfb9a7638fb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "1a9b67e82dffbcfb9a7638fb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "1c7cbee280436aba59bb2771", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "1c7cbee280436aba59bb2771", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "1c7cbee280436aba59bb2771", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "1cab1629f12852525faed249", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Beta"}
+{"id": "1cab1629f12852525faed249", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "1cab1629f12852525faed249", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "1ccc8edb2017610377f518ad", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "1ccc8edb2017610377f518ad", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Risks"}
+{"id": "1ccc8edb2017610377f518ad", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "1d7840c5a76763d5a0529e77", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "1d7840c5a76763d5a0529e77", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "1d7840c5a76763d5a0529e77", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "1e866ada200f8f05da42ac43", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "1e866ada200f8f05da42ac43", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "1e866ada200f8f05da42ac43", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Indigo"}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "2099604fda36ae3de6b92157", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "2099604fda36ae3de6b92157", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Verify"}
+{"id": "2099604fda36ae3de6b92157", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "211f2dc1650a68ed3ec8a4cc", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "211f2dc1650a68ed3ec8a4cc", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "211f2dc1650a68ed3ec8a4cc", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "220a68e6168d702cfcca2593", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "220a68e6168d702cfcca2593", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "220a68e6168d702cfcca2593", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "2271cc312484f6fc27eddd83", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "2271cc312484f6fc27eddd83", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "2271cc312484f6fc27eddd83", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "22da52cb37ffbce0b1119a0d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Methods"}
+{"id": "22da52cb37ffbce0b1119a0d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "22da52cb37ffbce0b1119a0d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "235a261c0bf806ce037ffec8", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "235a261c0bf806ce037ffec8", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "235a261c0bf806ce037ffec8", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "2371aa84a100fac914e5fcf3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "2371aa84a100fac914e5fcf3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "2371aa84a100fac914e5fcf3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "240af368275e17eb28329160", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "240af368275e17eb28329160", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "240af368275e17eb28329160", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "24ead9d6b19f73268e50149a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Beta"}
+{"id": "24ead9d6b19f73268e50149a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "24ead9d6b19f73268e50149a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "250dd5f0270a45b07e56256e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "250dd5f0270a45b07e56256e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "250dd5f0270a45b07e56256e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "278db27b9fa0594dd7b492b6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "278db27b9fa0594dd7b492b6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "278db27b9fa0594dd7b492b6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "27efcc93d1bfc2e4c1970873", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Cypress"}
+{"id": "27efcc93d1bfc2e4c1970873", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "27efcc93d1bfc2e4c1970873", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "2b68d3a88499b07a646d366a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "2b68d3a88499b07a646d366a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "2b68d3a88499b07a646d366a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "2b93fbadbed8dcf0b14e5250", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "2b93fbadbed8dcf0b14e5250", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "2b93fbadbed8dcf0b14e5250", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "2dbc64450890a33db28348f8", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "2dbc64450890a33db28348f8", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "2dbc64450890a33db28348f8", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "31e98354c1623f96656b4220", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Delta"}
+{"id": "31e98354c1623f96656b4220", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Theta"}
+{"id": "31e98354c1623f96656b4220", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "32686f536e3d91a8c4c7d33a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "32686f536e3d91a8c4c7d33a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "32686f536e3d91a8c4c7d33a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "32d53c11c1c73ce72c4d2f48", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "32d53c11c1c73ce72c4d2f48", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "32d53c11c1c73ce72c4d2f48", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "33191cc6507e277509188bfb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "33191cc6507e277509188bfb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "33191cc6507e277509188bfb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "336afa2e873347776aa2f216", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "336afa2e873347776aa2f216", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "336afa2e873347776aa2f216", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "3585f9a2b9ef580fb92befb4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "3585f9a2b9ef580fb92befb4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "3585f9a2b9ef580fb92befb4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "36cea0c45e280a4121c81b2d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "36cea0c45e280a4121c81b2d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "36cea0c45e280a4121c81b2d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "390708a08295b8434a8e3f88", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Client"}
+{"id": "390708a08295b8434a8e3f88", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Integration"}
+{"id": "390708a08295b8434a8e3f88", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "397b15b62dc36d3559852a2b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "397b15b62dc36d3559852a2b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "397b15b62dc36d3559852a2b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder South"}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "3a65da469f5dc16ddf3fb3bc", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "3a65da469f5dc16ddf3fb3bc", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "3a65da469f5dc16ddf3fb3bc", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "3d46b13aec4b4c8fa0613625", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Delta"}
+{"id": "3d46b13aec4b4c8fa0613625", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "3d46b13aec4b4c8fa0613625", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "3e70cdb1604a4f93c794764b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "3e70cdb1604a4f93c794764b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "3e70cdb1604a4f93c794764b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "3ebef79b1efcc92262364254", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "3ebef79b1efcc92262364254", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "3ebef79b1efcc92262364254", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "3fc26e903f2bcf0280969e3d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "3fc26e903f2bcf0280969e3d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Laurel"}
+{"id": "3fc26e903f2bcf0280969e3d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "40872921ca69319229913b3f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Training"}
+{"id": "40872921ca69319229913b3f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "40872921ca69319229913b3f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "40d416d7acbce3ab44edaec9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "40d416d7acbce3ab44edaec9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Client"}
+{"id": "40d416d7acbce3ab44edaec9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "4187ee7b0f1244423f1d707c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "4187ee7b0f1244423f1d707c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder Archive"}
+{"id": "4187ee7b0f1244423f1d707c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "41c87423ed70c78818ba5bf5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "41c87423ed70c78818ba5bf5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Archive"}
+{"id": "41c87423ed70c78818ba5bf5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "42f343cc4c7255ea7f150a9d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Validation"}
+{"id": "42f343cc4c7255ea7f150a9d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "42f343cc4c7255ea7f150a9d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "4428a489b75a9dfe0cbd3ccf", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Revenue"}
+{"id": "4428a489b75a9dfe0cbd3ccf", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Revenue"}
+{"id": "4428a489b75a9dfe0cbd3ccf", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "44c1e8a5619a55a71fbef698", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "44c1e8a5619a55a71fbef698", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "44c1e8a5619a55a71fbef698", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "4624e71f6e7f5e59ca1be928", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "4624e71f6e7f5e59ca1be928", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "4624e71f6e7f5e59ca1be928", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "46f17de7c346d5a1f5cf7d80", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "46f17de7c346d5a1f5cf7d80", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "46f17de7c346d5a1f5cf7d80", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "4823e125bc640bea3fdaa39c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "4823e125bc640bea3fdaa39c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Laurel"}
+{"id": "4823e125bc640bea3fdaa39c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Large"}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Small"}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "497679548556575f98c0a96f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "497679548556575f98c0a96f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "497679548556575f98c0a96f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "4a9edb648f1aa0be10650a49", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Intro"}
+{"id": "4a9edb648f1aa0be10650a49", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "4a9edb648f1aa0be10650a49", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "4aa43b30f38ab2d9d83b31ce", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Methods"}
+{"id": "4aa43b30f38ab2d9d83b31ce", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "4aa43b30f38ab2d9d83b31ce", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "4c02be8f5455f41fa9ff0661", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "4c02be8f5455f41fa9ff0661", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "4c02be8f5455f41fa9ff0661", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "4cc1c177586bca9f7bfbd814", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Review"}
+{"id": "4cc1c177586bca9f7bfbd814", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "4cc1c177586bca9f7bfbd814", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "4d2a6227f3e01ae72268e170", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Errors"}
+{"id": "4d2a6227f3e01ae72268e170", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "4d2a6227f3e01ae72268e170", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "4e5267c29caa258a2960099c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "4e5267c29caa258a2960099c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder Draft"}
+{"id": "4e5267c29caa258a2960099c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "51525bc0b0eab79e4cbd2e4f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Client"}
+{"id": "51525bc0b0eab79e4cbd2e4f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "51525bc0b0eab79e4cbd2e4f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "51a49d93062fc650e8110e63", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "51a49d93062fc650e8110e63", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "51a49d93062fc650e8110e63", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "52cd1b04ac1226ab7cbfab51", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "52cd1b04ac1226ab7cbfab51", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "52cd1b04ac1226ab7cbfab51", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "535c212abebd998b2973f8a5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Client"}
+{"id": "535c212abebd998b2973f8a5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "535c212abebd998b2973f8a5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "53a372a436209e2743626aae", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "53a372a436209e2743626aae", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "53a372a436209e2743626aae", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "54744d4d77eaf1e33ce4fdd2", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "54744d4d77eaf1e33ce4fdd2", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "54744d4d77eaf1e33ce4fdd2", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "55daafd23fa933f9949a8f0a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "55daafd23fa933f9949a8f0a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "55daafd23fa933f9949a8f0a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "55f4c8d41300116bcbe2421f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "55f4c8d41300116bcbe2421f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "55f4c8d41300116bcbe2421f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "5631c586deaa8d33c7d7a60e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "5631c586deaa8d33c7d7a60e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "5631c586deaa8d33c7d7a60e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "568d22181808b40973f3ded4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "568d22181808b40973f3ded4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "568d22181808b40973f3ded4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "56d1c946d1d43fdaa209c3cc", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Small"}
+{"id": "56d1c946d1d43fdaa209c3cc", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "56d1c946d1d43fdaa209c3cc", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "5729967981f3ab26e70b5c22", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Cypress"}
+{"id": "5729967981f3ab26e70b5c22", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "5729967981f3ab26e70b5c22", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Approve"}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Approve"}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "5891af20addd9628d48d92ee", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Review"}
+{"id": "5891af20addd9628d48d92ee", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "5891af20addd9628d48d92ee", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "58ef98e58150325e381ffe1c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "58ef98e58150325e381ffe1c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Elm"}
+{"id": "58ef98e58150325e381ffe1c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "59100def9bb4b1eaa6806b23", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "59100def9bb4b1eaa6806b23", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Questions"}
+{"id": "59100def9bb4b1eaa6806b23", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "59eb22a1e3ef5921392d8bda", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "59eb22a1e3ef5921392d8bda", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "59eb22a1e3ef5921392d8bda", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "5ba2d79d1abc4f5a5c0e8e1a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "5ba2d79d1abc4f5a5c0e8e1a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "5ba2d79d1abc4f5a5c0e8e1a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "5bb544d21bf4433bb2483adb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "5bb544d21bf4433bb2483adb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "5bb544d21bf4433bb2483adb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "5be03a89dbff55226568d3b9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "5be03a89dbff55226568d3b9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "5be03a89dbff55226568d3b9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "5c312a82be1ecad70ef5a42d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "5c312a82be1ecad70ef5a42d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "5c312a82be1ecad70ef5a42d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "5cacac19053d87b633306b25", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "5cacac19053d87b633306b25", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder South"}
+{"id": "5cacac19053d87b633306b25", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "5dc7a9f733750fd0563f96d6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "5dc7a9f733750fd0563f96d6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "5dc7a9f733750fd0563f96d6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "5ff42fc6f181e597b637a748", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "5ff42fc6f181e597b637a748", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "5ff42fc6f181e597b637a748", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "6026f729cf04e09a4b218219", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Revenue"}
+{"id": "6026f729cf04e09a4b218219", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "6026f729cf04e09a4b218219", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "605050c108e83956cbe2c363", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "605050c108e83956cbe2c363", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "605050c108e83956cbe2c363", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "605e6484b992684cc0ecea31", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "605e6484b992684cc0ecea31", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "605e6484b992684cc0ecea31", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "60c69847dc110efc11dc3b32", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "60c69847dc110efc11dc3b32", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "60c69847dc110efc11dc3b32", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "614b965c88cbdd77a4ed74f3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "614b965c88cbdd77a4ed74f3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "614b965c88cbdd77a4ed74f3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "623932aa6722455db36be9c6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "623932aa6722455db36be9c6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "623932aa6722455db36be9c6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "63c9a168955d6dc699730cb1", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Appendix"}
+{"id": "63c9a168955d6dc699730cb1", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "63c9a168955d6dc699730cb1", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "643ff3d74b4c25dd03010ade", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Violet"}
+{"id": "643ff3d74b4c25dd03010ade", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Violet"}
+{"id": "643ff3d74b4c25dd03010ade", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "6995d6010ae70bfda04ca818", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Volume"}
+{"id": "6995d6010ae70bfda04ca818", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "6995d6010ae70bfda04ca818", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "6c058383887ff4ff82207bf1", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Methods"}
+{"id": "6c058383887ff4ff82207bf1", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "6c058383887ff4ff82207bf1", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "6ccd3140c4d68834a9959e55", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "6ccd3140c4d68834a9959e55", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "6ccd3140c4d68834a9959e55", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "6d1cd8a9b419275bccedd576", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Laurel"}
+{"id": "6d1cd8a9b419275bccedd576", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Juniper"}
+{"id": "6d1cd8a9b419275bccedd576", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "6ea786788075fed556b57a4a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "6ea786788075fed556b57a4a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Magnolia"}
+{"id": "6ea786788075fed556b57a4a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "6edc63229da4f382a44d11b0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "6edc63229da4f382a44d11b0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "6edc63229da4f382a44d11b0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "7215b766e2d621199db47a78", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Volume"}
+{"id": "7215b766e2d621199db47a78", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Volume"}
+{"id": "7215b766e2d621199db47a78", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "7335f8eaad34be54010339ba", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "7335f8eaad34be54010339ba", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "7335f8eaad34be54010339ba", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "73b592c0f8e22f405cd2601f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "73b592c0f8e22f405cd2601f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "73b592c0f8e22f405cd2601f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "740e3192fec060ae1d743832", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "740e3192fec060ae1d743832", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "740e3192fec060ae1d743832", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "74ac4aec8455b051770575a0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "74ac4aec8455b051770575a0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "74ac4aec8455b051770575a0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "74eab566808d286b3be5c890", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Appendix"}
+{"id": "74eab566808d286b3be5c890", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Appendix"}
+{"id": "74eab566808d286b3be5c890", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "7552c0b56169021ab4af41a0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Client"}
+{"id": "7552c0b56169021ab4af41a0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Client"}
+{"id": "7552c0b56169021ab4af41a0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "75e9ba2dec78cf457accca17", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "75e9ba2dec78cf457accca17", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Draft"}
+{"id": "75e9ba2dec78cf457accca17", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "7671637af0949e643ee61867", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "7671637af0949e643ee61867", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Retention"}
+{"id": "7671637af0949e643ee61867", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "77233a7b7cf39384716beda2", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "77233a7b7cf39384716beda2", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "77233a7b7cf39384716beda2", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "786dc937bf965d172c9812f8", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Review"}
+{"id": "786dc937bf965d172c9812f8", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Review"}
+{"id": "786dc937bf965d172c9812f8", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "78884989de392e3b518dc6f5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "78884989de392e3b518dc6f5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder Current"}
+{"id": "78884989de392e3b518dc6f5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "79a3940db8179e9d7e2e1013", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "79a3940db8179e9d7e2e1013", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "79a3940db8179e9d7e2e1013", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "79fb722c7852cd28c80cc608", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "79fb722c7852cd28c80cc608", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Coverage"}
+{"id": "79fb722c7852cd28c80cc608", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Timeline"}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "7c4330fccb7f971d7a54914d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "7c4330fccb7f971d7a54914d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "7c4330fccb7f971d7a54914d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "7c727c2b61e18e88c1e57050", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Smoke"}
+{"id": "7c727c2b61e18e88c1e57050", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "7c727c2b61e18e88c1e57050", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "7c81b1aee611cb7c80c57f5d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "7c81b1aee611cb7c80c57f5d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "7c81b1aee611cb7c80c57f5d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "7d32f1f3e5d663c82511b1a4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "7d32f1f3e5d663c82511b1a4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "7d32f1f3e5d663c82511b1a4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "7f73ae62f59f0b9ce3e0b04f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Review"}
+{"id": "7f73ae62f59f0b9ce3e0b04f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "7f73ae62f59f0b9ce3e0b04f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "8044836000f560821ad89bc4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "8044836000f560821ad89bc4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "8044836000f560821ad89bc4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "80c4bfee94354fa401f67179", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Audit"}
+{"id": "80c4bfee94354fa401f67179", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Audit"}
+{"id": "80c4bfee94354fa401f67179", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "80eac4c8cd6b11ad5356e3b5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Laurel"}
+{"id": "80eac4c8cd6b11ad5356e3b5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "80eac4c8cd6b11ad5356e3b5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "8132e68ed9b13eaddbb0d761", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Validation"}
+{"id": "8132e68ed9b13eaddbb0d761", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8132e68ed9b13eaddbb0d761", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "81513d14a20365c0ba7dfa87", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "81513d14a20365c0ba7dfa87", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "81513d14a20365c0ba7dfa87", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "8154e782611e588cd6abddd7", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Dense"}
+{"id": "8154e782611e588cd6abddd7", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Tall"}
+{"id": "8154e782611e588cd6abddd7", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "821980d4f6dbfbc7f5809ee6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "821980d4f6dbfbc7f5809ee6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "821980d4f6dbfbc7f5809ee6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "82255b96796037bebcee933a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Errors"}
+{"id": "82255b96796037bebcee933a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "82255b96796037bebcee933a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "8240600cc930de84df1a4362", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Review"}
+{"id": "8240600cc930de84df1a4362", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Archive"}
+{"id": "8240600cc930de84df1a4362", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "826f2268b3fbca79f3d0e91a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "826f2268b3fbca79f3d0e91a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "826f2268b3fbca79f3d0e91a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "82966faf1a4d6d3c15104591", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "82966faf1a4d6d3c15104591", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "82966faf1a4d6d3c15104591", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "83d011818131b1fe9efb0530", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Large"}
+{"id": "83d011818131b1fe9efb0530", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Large"}
+{"id": "83d011818131b1fe9efb0530", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "842886236e8b07de4ba87372", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "842886236e8b07de4ba87372", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "842886236e8b07de4ba87372", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "8488ba10b06965ba5d7324b0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Volume"}
+{"id": "8488ba10b06965ba5d7324b0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Revenue"}
+{"id": "8488ba10b06965ba5d7324b0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "8557572e100b7b3c4a1485ac", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Validation"}
+{"id": "8557572e100b7b3c4a1485ac", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Backup"}
+{"id": "8557572e100b7b3c4a1485ac", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "856de944a284f30e3b081175", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "856de944a284f30e3b081175", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "856de944a284f30e3b081175", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "860e7ac243129ac316e9ac4f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Review"}
+{"id": "860e7ac243129ac316e9ac4f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "860e7ac243129ac316e9ac4f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "8856bca411a1ee6581a66dd1", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "8856bca411a1ee6581a66dd1", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8856bca411a1ee6581a66dd1", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "88d1206e6bbc1eb6b2f0bbe2", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "88d1206e6bbc1eb6b2f0bbe2", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "88d1206e6bbc1eb6b2f0bbe2", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "894d523da8394de52502b2a2", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Audit"}
+{"id": "894d523da8394de52502b2a2", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Audit"}
+{"id": "894d523da8394de52502b2a2", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "8962180edb82ad7075fd4c45", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "8962180edb82ad7075fd4c45", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8962180edb82ad7075fd4c45", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "897eba01b61cce9862a36c62", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Volume"}
+{"id": "897eba01b61cce9862a36c62", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "897eba01b61cce9862a36c62", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "89be8ae1e40d8aac0c845b26", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "89be8ae1e40d8aac0c845b26", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "89be8ae1e40d8aac0c845b26", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "8a1289e875bc6483629cbec7", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Small"}
+{"id": "8a1289e875bc6483629cbec7", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Compact"}
+{"id": "8a1289e875bc6483629cbec7", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "8a57ea722493a6b3d331ea6d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Small"}
+{"id": "8a57ea722493a6b3d331ea6d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8a57ea722493a6b3d331ea6d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "8b0cb0dab993918b3848e438", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "8b0cb0dab993918b3848e438", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8b0cb0dab993918b3848e438", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "8b6ede24d9174ebe204c05ab", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Review"}
+{"id": "8b6ede24d9174ebe204c05ab", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Review"}
+{"id": "8b6ede24d9174ebe204c05ab", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "8bc6bdbff15e9fc8118d3890", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "8bc6bdbff15e9fc8118d3890", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "8bc6bdbff15e9fc8118d3890", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "8dd3fb02058046003298847d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "8dd3fb02058046003298847d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8dd3fb02058046003298847d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "8e4c2ad01a64fceab704b86c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Training"}
+{"id": "8e4c2ad01a64fceab704b86c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "8e4c2ad01a64fceab704b86c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "8f6573ddd073833188db9d44", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Revenue"}
+{"id": "8f6573ddd073833188db9d44", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Traffic"}
+{"id": "8f6573ddd073833188db9d44", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "8f9e9cae7326bfb11d811bce", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Cedar"}
+{"id": "8f9e9cae7326bfb11d811bce", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Cedar"}
+{"id": "8f9e9cae7326bfb11d811bce", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "90f0f7066a799c68ea0c99f3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Risks"}
+{"id": "90f0f7066a799c68ea0c99f3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Intro"}
+{"id": "90f0f7066a799c68ea0c99f3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "9206898f22a96cc8cb401c64", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Dense"}
+{"id": "9206898f22a96cc8cb401c64", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "9206898f22a96cc8cb401c64", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "94f66d7e82583a87f91384d9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Smoke"}
+{"id": "94f66d7e82583a87f91384d9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Smoke"}
+{"id": "94f66d7e82583a87f91384d9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "958c98735d3d0c0fc355168b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Review"}
+{"id": "958c98735d3d0c0fc355168b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Review"}
+{"id": "958c98735d3d0c0fc355168b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "964fcd49b874ae92a711f67f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Medium"}
+{"id": "964fcd49b874ae92a711f67f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Medium"}
+{"id": "964fcd49b874ae92a711f67f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "966043d02eb5d82b718523de", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "966043d02eb5d82b718523de", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "966043d02eb5d82b718523de", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "96a7f50418a9035400cc1797", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Appendix"}
+{"id": "96a7f50418a9035400cc1797", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "96a7f50418a9035400cc1797", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "9831f6f729227282a9707536", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "9831f6f729227282a9707536", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "9831f6f729227282a9707536", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "98da3621fc952002d43ac20c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "98da3621fc952002d43ac20c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "98da3621fc952002d43ac20c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "9925975b13d4d0a77c9a7cda", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "9925975b13d4d0a77c9a7cda", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "9925975b13d4d0a77c9a7cda", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "9927cab4a9b90a10edc447da", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Cypress"}
+{"id": "9927cab4a9b90a10edc447da", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Cypress"}
+{"id": "9927cab4a9b90a10edc447da", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "994db11cc85769797767f4e4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "994db11cc85769797767f4e4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "994db11cc85769797767f4e4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "99de81ecf864c08538c58606", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "99de81ecf864c08538c58606", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "99de81ecf864c08538c58606", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "9ac324f319abfd829a366f1a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Beta"}
+{"id": "9ac324f319abfd829a366f1a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "9ac324f319abfd829a366f1a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "9af05a17038212b983899e06", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "9af05a17038212b983899e06", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "9af05a17038212b983899e06", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "9b5a3c47c46f4110d3fe5091", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "9b5a3c47c46f4110d3fe5091", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "9b5a3c47c46f4110d3fe5091", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "9cd481c0885789c92fee61bd", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "9cd481c0885789c92fee61bd", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "9cd481c0885789c92fee61bd", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "9e5089d1bba0ec043da2f62d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "9e5089d1bba0ec043da2f62d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "9e5089d1bba0ec043da2f62d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "9e7c56f0615868cea1e92e8c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "9e7c56f0615868cea1e92e8c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "9e7c56f0615868cea1e92e8c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "9f4b2928d96c5983a5b851e6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "9f4b2928d96c5983a5b851e6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "9f4b2928d96c5983a5b851e6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "9fc80b6641b5425e69115f14", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "9fc80b6641b5425e69115f14", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "9fc80b6641b5425e69115f14", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "a0367efb4e346cb6d7a74d6f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Errors"}
+{"id": "a0367efb4e346cb6d7a74d6f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Chart Traffic"}
+{"id": "a0367efb4e346cb6d7a74d6f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "a07995d14fc790de0cb2d1e0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "a07995d14fc790de0cb2d1e0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a07995d14fc790de0cb2d1e0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "a11352f1dccc5300bf2431dd", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "a11352f1dccc5300bf2431dd", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a11352f1dccc5300bf2431dd", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "a123e36759011d5f4f67f0d7", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Review"}
+{"id": "a123e36759011d5f4f67f0d7", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a123e36759011d5f4f67f0d7", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "a1c406e19ce634eb151b4e6a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "a1c406e19ce634eb151b4e6a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a1c406e19ce634eb151b4e6a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Approve"}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "a6277c22670f9d395b3b4362", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "a6277c22670f9d395b3b4362", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "a6277c22670f9d395b3b4362", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "a79afd8c2633dfcea0a07883", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Dense"}
+{"id": "a79afd8c2633dfcea0a07883", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a79afd8c2633dfcea0a07883", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "a8a466796f042cd74a4c09c4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "a8a466796f042cd74a4c09c4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a8a466796f042cd74a4c09c4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "a8b45aa49466356da679cef5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Errors"}
+{"id": "a8b45aa49466356da679cef5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a8b45aa49466356da679cef5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "a942500e26ee8918fea29351", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Approve"}
+{"id": "a942500e26ee8918fea29351", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Archive"}
+{"id": "a942500e26ee8918fea29351", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "a99cc6cfad28a24c2c781df3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "a99cc6cfad28a24c2c781df3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "a99cc6cfad28a24c2c781df3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "aa25782fcbdee857fc129e43", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "aa25782fcbdee857fc129e43", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "aa25782fcbdee857fc129e43", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "aa936151e58a57a01d76861d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Medium"}
+{"id": "aa936151e58a57a01d76861d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Compact"}
+{"id": "aa936151e58a57a01d76861d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "acd1b82e034efe41b6d18ef4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Control"}
+{"id": "acd1b82e034efe41b6d18ef4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "acd1b82e034efe41b6d18ef4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "acea6a38c89514107d46adf6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Dense"}
+{"id": "acea6a38c89514107d46adf6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "acea6a38c89514107d46adf6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "ad4c6c0f301a643615d9dbf6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Audit"}
+{"id": "ad4c6c0f301a643615d9dbf6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "ad4c6c0f301a643615d9dbf6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "ade31cbc2bb56a244b86206b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Cypress"}
+{"id": "ade31cbc2bb56a244b86206b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Poplar"}
+{"id": "ade31cbc2bb56a244b86206b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "ae2694d5b7466a71ac41bb63", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Smoke"}
+{"id": "ae2694d5b7466a71ac41bb63", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Integration"}
+{"id": "ae2694d5b7466a71ac41bb63", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "ae32e14f27b576f366f90fd9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Cedar"}
+{"id": "ae32e14f27b576f366f90fd9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "ae32e14f27b576f366f90fd9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "af0c0fc425d957f2f3fc70b6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Cedar"}
+{"id": "af0c0fc425d957f2f3fc70b6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "af0c0fc425d957f2f3fc70b6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "af75f2c9d5c4c712b9736710", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Cedar"}
+{"id": "af75f2c9d5c4c712b9736710", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "af75f2c9d5c4c712b9736710", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "b0118cc7f4861c7275a81d62", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "b0118cc7f4861c7275a81d62", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b0118cc7f4861c7275a81d62", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b01f09786b6720ff104b650a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "b01f09786b6720ff104b650a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b01f09786b6720ff104b650a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "b033937511a6d0b1195e2bf2", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Review"}
+{"id": "b033937511a6d0b1195e2bf2", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "b033937511a6d0b1195e2bf2", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "b14767cde3847b4751af06bd", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "b14767cde3847b4751af06bd", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b14767cde3847b4751af06bd", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b1de2dad004d751889da2df7", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "b1de2dad004d751889da2df7", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b1de2dad004d751889da2df7", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b26ce777ac33a234c1b3bd23", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "b26ce777ac33a234c1b3bd23", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder Archive"}
+{"id": "b26ce777ac33a234c1b3bd23", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b2c2de50df8a90e9733cb96e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "b2c2de50df8a90e9733cb96e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b2c2de50df8a90e9733cb96e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b37af353e3364bb62d4039d8", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "b37af353e3364bb62d4039d8", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b37af353e3364bb62d4039d8", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b49295b9c8a97aaed9b15ab3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "b49295b9c8a97aaed9b15ab3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "b49295b9c8a97aaed9b15ab3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "b516d471e08c4f9f32b1fbdd", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Methods"}
+{"id": "b516d471e08c4f9f32b1fbdd", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b516d471e08c4f9f32b1fbdd", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b5f943f35550bb5ce44e2e4f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "b5f943f35550bb5ce44e2e4f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "b5f943f35550bb5ce44e2e4f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "b66773fb0e04a8361833520b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Beta"}
+{"id": "b66773fb0e04a8361833520b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b66773fb0e04a8361833520b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b76cffe7a98686c84953eaef", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Smoke"}
+{"id": "b76cffe7a98686c84953eaef", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b76cffe7a98686c84953eaef", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b798945b4f1aa038c64b988c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "b798945b4f1aa038c64b988c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "b798945b4f1aa038c64b988c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "b7d56c76d7cdac2b9e4b8693", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "b7d56c76d7cdac2b9e4b8693", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "b7d56c76d7cdac2b9e4b8693", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "b9a3e2bef2eefaf4dafe0be4", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "b9a3e2bef2eefaf4dafe0be4", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "b9a3e2bef2eefaf4dafe0be4", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "ba206afbb6306ef66b59f09e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "ba206afbb6306ef66b59f09e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "ba206afbb6306ef66b59f09e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Pilot"}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "bbbd43d54b6cbc68dd767cba", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "bbbd43d54b6cbc68dd767cba", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Prototype Compact"}
+{"id": "bbbd43d54b6cbc68dd767cba", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "bcee182322ba69768f22f2af", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "bcee182322ba69768f22f2af", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Aspen"}
+{"id": "bcee182322ba69768f22f2af", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "bdcabcddfb3f99cc0336bfbb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "bdcabcddfb3f99cc0336bfbb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "bdcabcddfb3f99cc0336bfbb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "bfc3cbd04734de532d0016cc", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "bfc3cbd04734de532d0016cc", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "bfc3cbd04734de532d0016cc", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c0a08ff188b51519b2db3130", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Wide"}
+{"id": "c0a08ff188b51519b2db3130", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c0a08ff188b51519b2db3130", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "c0d0b7d1cd43e19693c3a537", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Workflow Route"}
+{"id": "c0d0b7d1cd43e19693c3a537", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Workflow Deploy"}
+{"id": "c0d0b7d1cd43e19693c3a537", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "c1cc5a8210768e65f1fe81c7", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Control"}
+{"id": "c1cc5a8210768e65f1fe81c7", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c1cc5a8210768e65f1fe81c7", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c29325ac709e2f3b30b6a5ba", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "c29325ac709e2f3b30b6a5ba", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c29325ac709e2f3b30b6a5ba", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "c2c6c1a692b7345f4d59ab67", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Results"}
+{"id": "c2c6c1a692b7345f4d59ab67", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c2c6c1a692b7345f4d59ab67", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "c2f4b34d69742c0b13f59fb3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "c2f4b34d69742c0b13f59fb3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c2f4b34d69742c0b13f59fb3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c30ac0ae92b1f8a5e9bf7317", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "c30ac0ae92b1f8a5e9bf7317", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c30ac0ae92b1f8a5e9bf7317", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c337c1ba1dcbfd6d504c5c35", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Laurel"}
+{"id": "c337c1ba1dcbfd6d504c5c35", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c337c1ba1dcbfd6d504c5c35", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c3e1ab1f71c296b4b9f3034d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Review"}
+{"id": "c3e1ab1f71c296b4b9f3034d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Methods"}
+{"id": "c3e1ab1f71c296b4b9f3034d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "c4c5b51e73967dffa802e4ee", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Medium"}
+{"id": "c4c5b51e73967dffa802e4ee", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c4c5b51e73967dffa802e4ee", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c4d47ad393ebf4311cda44b0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder West"}
+{"id": "c4d47ad393ebf4311cda44b0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Folder South"}
+{"id": "c4d47ad393ebf4311cda44b0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "c63284b48b1d7ee6e8c82f36", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Methods"}
+{"id": "c63284b48b1d7ee6e8c82f36", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Results"}
+{"id": "c63284b48b1d7ee6e8c82f36", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "c717677423dd82e8735ca9a5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Control"}
+{"id": "c717677423dd82e8735ca9a5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Holdout"}
+{"id": "c717677423dd82e8735ca9a5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "c7e6f85fb209f0588d7779ab", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Latency"}
+{"id": "c7e6f85fb209f0588d7779ab", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "c7e6f85fb209f0588d7779ab", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Load"}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "c84641a9bdc28cc0ddc3ff5e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Control"}
+{"id": "c84641a9bdc28cc0ddc3ff5e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Control"}
+{"id": "c84641a9bdc28cc0ddc3ff5e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "c88170067d401008fc06bf63", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "c88170067d401008fc06bf63", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Eta"}
+{"id": "c88170067d401008fc06bf63", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Maple"}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "cb0065b4d879c6fc7e1fac09", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "cb0065b4d879c6fc7e1fac09", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Load"}
+{"id": "cb0065b4d879c6fc7e1fac09", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "ccb4f9cea22b69d756386199", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Risks"}
+{"id": "ccb4f9cea22b69d756386199", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Risks"}
+{"id": "ccb4f9cea22b69d756386199", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "cdccb0d4f8d053a853108d6c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "cdccb0d4f8d053a853108d6c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "cdccb0d4f8d053a853108d6c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "ce1a39e813d55e9ba49abdd1", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Appendix"}
+{"id": "ce1a39e813d55e9ba49abdd1", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "ce1a39e813d55e9ba49abdd1", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "cfd619f6fb079aec01ebb183", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Amber"}
+{"id": "cfd619f6fb079aec01ebb183", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "cfd619f6fb079aec01ebb183", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "d1210bc9f43501f567267295", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "d1210bc9f43501f567267295", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "d1210bc9f43501f567267295", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "d18001a45e77a6de05e0b60b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "d18001a45e77a6de05e0b60b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "d18001a45e77a6de05e0b60b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "d27e21394f57423dbf1bef2c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Zeta"}
+{"id": "d27e21394f57423dbf1bef2c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "d27e21394f57423dbf1bef2c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "d35c7180ed3bf70e8d892654", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "d35c7180ed3bf70e8d892654", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "d35c7180ed3bf70e8d892654", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "d4436015cc0715214a7422cd", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Model Birch"}
+{"id": "d4436015cc0715214a7422cd", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Model Spruce"}
+{"id": "d4436015cc0715214a7422cd", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "d55378721aa5a5064af513a1", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Oak"}
+{"id": "d55378721aa5a5064af513a1", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Poplar"}
+{"id": "d55378721aa5a5064af513a1", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Copper"}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "d8441291a1678ecbd1396baf", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Review"}
+{"id": "d8441291a1678ecbd1396baf", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "d8441291a1678ecbd1396baf", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "d85599f64c43f89c6c95b8fb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Methods"}
+{"id": "d85599f64c43f89c6c95b8fb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "d85599f64c43f89c6c95b8fb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "d86523085cb3104921d96f80", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Violet"}
+{"id": "d86523085cb3104921d96f80", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "d86523085cb3104921d96f80", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "daf2cff9ac465b69f32a4f60", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "daf2cff9ac465b69f32a4f60", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "daf2cff9ac465b69f32a4f60", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "dd22537f17ba7e193e8a1ce1", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Audit"}
+{"id": "dd22537f17ba7e193e8a1ce1", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "dd22537f17ba7e193e8a1ce1", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "df035ef734cd41f6427328ff", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Laurel"}
+{"id": "df035ef734cd41f6427328ff", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "df035ef734cd41f6427328ff", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "df9876d1887027c22657dcc6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "df9876d1887027c22657dcc6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Room Juniper"}
+{"id": "df9876d1887027c22657dcc6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "e083dae7e3d2e3448add256b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Intro"}
+{"id": "e083dae7e3d2e3448add256b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "e083dae7e3d2e3448add256b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "e38a7cf3d1f744765bbb4f6a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Risks"}
+{"id": "e38a7cf3d1f744765bbb4f6a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "e38a7cf3d1f744765bbb4f6a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "e433641e418791a9963587d9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Room Hickory"}
+{"id": "e433641e418791a9963587d9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "e433641e418791a9963587d9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Large"}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "e6410312d586b6dfc509de93", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Training"}
+{"id": "e6410312d586b6dfc509de93", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Training"}
+{"id": "e6410312d586b6dfc509de93", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Notes"}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "ea91790127dfd2d797eb1755", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Violet"}
+{"id": "ea91790127dfd2d797eb1755", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Indigo"}
+{"id": "ea91790127dfd2d797eb1755", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "eababe9b62d0b805d118348d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Violet"}
+{"id": "eababe9b62d0b805d118348d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "eababe9b62d0b805d118348d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Alpha"}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "f139c6ae837d7fb9edb100e6", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "f139c6ae837d7fb9edb100e6", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Test API"}
+{"id": "f139c6ae837d7fb9edb100e6", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "f2884a4e783fbd3bf8a55eaa", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Branch Silver"}
+{"id": "f2884a4e783fbd3bf8a55eaa", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Branch Coral"}
+{"id": "f2884a4e783fbd3bf8a55eaa", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "f2a822083f0014af9d1bd363", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Experiment Delta"}
+{"id": "f2a822083f0014af9d1bd363", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "f2a822083f0014af9d1bd363", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "f2d86b61b9ae60154148c68a", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Test Unit"}
+{"id": "f2d86b61b9ae60154148c68a", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "f2d86b61b9ae60154148c68a", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "f3756ae69b8555894f1fe569", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Methods"}
+{"id": "f3756ae69b8555894f1fe569", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "f3756ae69b8555894f1fe569", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Timeline"}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "f6adc71742d0f5450d70a51b", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Medium"}
+{"id": "f6adc71742d0f5450d70a51b", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "f6adc71742d0f5450d70a51b", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "f7dfc8fd25b6e97fe7161e97", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Dataset Training"}
+{"id": "f7dfc8fd25b6e97fe7161e97", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Dataset Control"}
+{"id": "f7dfc8fd25b6e97fe7161e97", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "SUPERSEDED"}
+{"id": "f9dc3ccca24ebc7910a3a869", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Methods"}
+{"id": "f9dc3ccca24ebc7910a3a869", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "f9dc3ccca24ebc7910a3a869", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "fa98aed1c78847af4d6fe5ab", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Revenue"}
+{"id": "fa98aed1c78847af4d6fe5ab", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "fa98aed1c78847af4d6fe5ab", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Prototype Large"}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Timeline"}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Timeline"}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Slide Methods"}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "fcb60789658f1af08b2fe30d", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Slide Risks"}
+{"id": "fcb60789658f1af08b2fe30d", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "fcb60789658f1af08b2fe30d", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Chart Usage"}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "REJECTED"}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "Document Summary"}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "ACCEPTED"}
+{"id": "fd91d0a6a86d2b93d9be65e9", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder North"}
+{"id": "fd91d0a6a86d2b93d9be65e9", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "fd91d0a6a86d2b93d9be65e9", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}
+{"id": "ff80326baf3367fd0eb89057", "question_type": "factual_recall", "method": "deterministic_predicted_state", "prediction": "Folder East"}
+{"id": "ff80326baf3367fd0eb89057", "question_type": "reference_resolution", "method": "deterministic_predicted_state", "prediction": "UNRESOLVED"}
+{"id": "ff80326baf3367fd0eb89057", "question_type": "grounding_status", "method": "deterministic_predicted_state", "prediction": "PENDING"}

@@ -1,0 +1,144 @@
+{"id": "005a7cc692bb148f425e204b", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Model Birch", "memory_tokens": 102, "prompt_tokens": 277}
+{"id": "005a7cc692bb148f425e204b", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Model Birch", "memory_tokens": 102, "prompt_tokens": 298}
+{"id": "005a7cc692bb148f425e204b", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 102, "prompt_tokens": 286}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Workflow Approve", "memory_tokens": 104, "prompt_tokens": 280}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 301}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 104, "prompt_tokens": 289}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Room Hickory", "memory_tokens": 104, "prompt_tokens": 281}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 302}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 104, "prompt_tokens": 290}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Folder North", "memory_tokens": 102, "prompt_tokens": 276}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 297}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 102, "prompt_tokens": 285}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Experiment Alpha", "memory_tokens": 102, "prompt_tokens": 277}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 298}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 102, "prompt_tokens": 286}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Branch Copper", "memory_tokens": 103, "prompt_tokens": 278}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Branch Indigo", "memory_tokens": 103, "prompt_tokens": 299}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 103, "prompt_tokens": 287}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Experiment Alpha", "memory_tokens": 103, "prompt_tokens": 278}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Experiment Gamma", "memory_tokens": 103, "prompt_tokens": 299}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 103, "prompt_tokens": 287}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Room Hickory", "memory_tokens": 105, "prompt_tokens": 282}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 105, "prompt_tokens": 303}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 105, "prompt_tokens": 291}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Folder North", "memory_tokens": 101, "prompt_tokens": 275}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Folder South", "memory_tokens": 101, "prompt_tokens": 296}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 101, "prompt_tokens": 284}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 276}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 297}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 102, "prompt_tokens": 285}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Prototype Large", "memory_tokens": 100, "prompt_tokens": 274}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Prototype Small", "memory_tokens": 100, "prompt_tokens": 295}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 100, "prompt_tokens": 283}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Dataset Holdout", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Dataset Holdout", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Chart Usage", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Chart Errors", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Branch Copper", "memory_tokens": 101, "prompt_tokens": 276}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Branch Copper", "memory_tokens": 101, "prompt_tokens": 297}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 101, "prompt_tokens": 285}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 105, "prompt_tokens": 282}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 105, "prompt_tokens": 303}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 105, "prompt_tokens": 291}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Workflow Approve", "memory_tokens": 103, "prompt_tokens": 279}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Workflow Approve", "memory_tokens": 103, "prompt_tokens": 300}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 103, "prompt_tokens": 288}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Dataset Pilot", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Slide Timeline", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Slide Timeline", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "83d011818131b1fe9efb0530", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Prototype Large", "memory_tokens": 99, "prompt_tokens": 273}
+{"id": "83d011818131b1fe9efb0530", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Prototype Small", "memory_tokens": 99, "prompt_tokens": 294}
+{"id": "83d011818131b1fe9efb0530", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 99, "prompt_tokens": 282}
+{"id": "8dd3fb02058046003298847d", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Chart Usage", "memory_tokens": 105, "prompt_tokens": 280}
+{"id": "8dd3fb02058046003298847d", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 105, "prompt_tokens": 301}
+{"id": "8dd3fb02058046003298847d", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 105, "prompt_tokens": 289}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Branch Copper", "memory_tokens": 103, "prompt_tokens": 278}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 103, "prompt_tokens": 299}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 103, "prompt_tokens": 287}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Workflow Approve", "memory_tokens": 104, "prompt_tokens": 280}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 301}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 104, "prompt_tokens": 289}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Dataset Pilot", "memory_tokens": 102, "prompt_tokens": 277}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Dataset Holdout", "memory_tokens": 102, "prompt_tokens": 298}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 102, "prompt_tokens": 286}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Experiment Alpha", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "a942500e26ee8918fea29351", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Workflow Archive", "memory_tokens": 103, "prompt_tokens": 279}
+{"id": "a942500e26ee8918fea29351", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Workflow Archive", "memory_tokens": 103, "prompt_tokens": 300}
+{"id": "a942500e26ee8918fea29351", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 103, "prompt_tokens": 288}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 276}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 297}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 102, "prompt_tokens": 285}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Folder North", "memory_tokens": 100, "prompt_tokens": 274}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 100, "prompt_tokens": 295}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 100, "prompt_tokens": 283}
+{"id": "b14767cde3847b4751af06bd", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 105, "prompt_tokens": 280}
+{"id": "b14767cde3847b4751af06bd", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 105, "prompt_tokens": 301}
+{"id": "b14767cde3847b4751af06bd", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 105, "prompt_tokens": 289}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Test Unit", "memory_tokens": 103, "prompt_tokens": 277}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 103, "prompt_tokens": 298}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 103, "prompt_tokens": 286}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Dataset Pilot", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Test Load", "memory_tokens": 102, "prompt_tokens": 276}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Test Load", "memory_tokens": 102, "prompt_tokens": 297}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 102, "prompt_tokens": 285}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Model Birch", "memory_tokens": 103, "prompt_tokens": 278}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Model Maple", "memory_tokens": 103, "prompt_tokens": 299}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 103, "prompt_tokens": 287}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Test Unit", "memory_tokens": 101, "prompt_tokens": 275}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Test Load", "memory_tokens": 101, "prompt_tokens": 296}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 101, "prompt_tokens": 284}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Branch Copper", "memory_tokens": 103, "prompt_tokens": 278}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 103, "prompt_tokens": 299}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 103, "prompt_tokens": 287}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Test Unit", "memory_tokens": 103, "prompt_tokens": 277}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 103, "prompt_tokens": 298}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 103, "prompt_tokens": 286}
+{"id": "df9876d1887027c22657dcc6", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Room Hickory", "memory_tokens": 105, "prompt_tokens": 282}
+{"id": "df9876d1887027c22657dcc6", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Room Juniper", "memory_tokens": 105, "prompt_tokens": 303}
+{"id": "df9876d1887027c22657dcc6", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 105, "prompt_tokens": 291}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Prototype Large", "memory_tokens": 101, "prompt_tokens": 275}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 101, "prompt_tokens": 296}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 101, "prompt_tokens": 284}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Document Notes", "memory_tokens": 101, "prompt_tokens": 275}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Document Notes", "memory_tokens": 101, "prompt_tokens": 296}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 101, "prompt_tokens": 284}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "factual_recall", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 276}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 102, "prompt_tokens": 297}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 102, "prompt_tokens": 285}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Experiment Alpha", "memory_tokens": 104, "prompt_tokens": 279}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 104, "prompt_tokens": 300}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 104, "prompt_tokens": 288}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Slide Timeline", "memory_tokens": 106, "prompt_tokens": 281}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 106, "prompt_tokens": 302}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 106, "prompt_tokens": 290}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Prototype Large", "memory_tokens": 101, "prompt_tokens": 275}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 101, "prompt_tokens": 296}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "grounding_status", "method": "guided_gold", "prediction": "PENDING", "memory_tokens": 101, "prompt_tokens": 284}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Slide Timeline", "memory_tokens": 106, "prompt_tokens": 281}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 106, "prompt_tokens": 302}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "grounding_status", "method": "guided_gold", "prediction": "REJECTED", "memory_tokens": 106, "prompt_tokens": 290}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Slide Methods", "memory_tokens": 105, "prompt_tokens": 280}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Slide Methods", "memory_tokens": 105, "prompt_tokens": 301}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "grounding_status", "method": "guided_gold", "prediction": "SUPERSEDED", "memory_tokens": 105, "prompt_tokens": 289}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Chart Usage", "memory_tokens": 103, "prompt_tokens": 278}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "UNRESOLVED", "memory_tokens": 103, "prompt_tokens": 299}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 103, "prompt_tokens": 287}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "factual_recall", "method": "guided_gold", "prediction": "Document Summary", "memory_tokens": 100, "prompt_tokens": 274}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "reference_resolution", "method": "guided_gold", "prediction": "Document Summary", "memory_tokens": 100, "prompt_tokens": 295}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "grounding_status", "method": "guided_gold", "prediction": "ACCEPTED", "memory_tokens": 100, "prompt_tokens": 283}

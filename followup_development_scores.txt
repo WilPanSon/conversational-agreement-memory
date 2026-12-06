@@ -1,0 +1,35 @@
+Proposal fields: 1600/1600 detected; 1600/1600 gold
+Exact decisions: 1030/1600; target-label decisions: 574/640
+Decision confusion (gold, predicted): {('C', 'C'): 655, ('C', 'P'): 30, ('C', 'R'): 515, ('P', 'P'): 295, ('P', 'R'): 25, ('R', 'R'): 80}
+Final prose original referent mentions: 253 / 320
+grounding_prose_v2 mean memory tokens 142.54 mean prompt tokens 282.4
+predicted_state_v2 mean memory tokens 105.76 mean prompt tokens 290.58
+
+deterministic_predicted_state
+  reference_resolution: 295/320 (92.2%)
+    accepted: 64/80
+    rejected: 80/80
+    unresolved: 80/80
+    revised: 71/80
+  factual_recall: 320/320 (100.0%)
+  grounding_status: 278/320 (86.9%)
+
+grounding_prose_v2
+  reference_resolution: 187/320 (58.4%)
+    accepted: 24/80
+    rejected: 54/80
+    unresolved: 43/80
+    revised: 66/80
+  factual_recall: 156/320 (48.8%)
+  grounding_status: 159/320 (49.7%)
+
+predicted_state_v2
+  reference_resolution: 268/320 (83.8%)
+    accepted: 44/80
+    rejected: 79/80
+    unresolved: 78/80
+    revised: 67/80
+  factual_recall: 267/320 (83.4%)
+  grounding_status: 269/320 (84.1%)
+Structured Qwen vs grounding_prose_v2 +25.3 pp (95% family bootstrap +19.4 to +31.2)
+Structured Qwen vs deterministic_predicted_state -8.4 pp (95% family bootstrap -11.9 to -5.3)

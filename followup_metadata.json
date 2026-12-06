@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.51.3",
+  "bitsandbytes": "0.50.2",
+  "budget": 256,
+  "quantization": "NF4 FP16",
+  "batch_size": 8,
+  "unique_generations": {
+    "gold instruction": 144,
+    "classify block 1": 93,
+    "prose block 1": 139,
+    "classify block 2": 169,
+    "prose block 2": 202,
+    "classify block 3": 137,
+    "prose block 3": 239,
+    "classify block 4": 240,
+    "prose block 4": 319,
+    "answering": 1839
+  },
+  "prompt_sha256": "239eec8fa530ac154c00010cee03fb744c64b8e8dfa43a5ab6e4be7ce028e9d9",
+  "elapsed_seconds": 2741.870094756
+}

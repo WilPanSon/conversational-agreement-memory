@@ -1,0 +1,20 @@
+
+Original explicit gold
+  reference_resolution: 33/48 (68.8%)
+    accepted: 1/12
+    rejected: 11/12
+    unresolved: 11/12
+    revised: 10/12
+  factual_recall: 45/48 (93.8%)
+  grounding_status: 43/48 (89.6%)
+
+Guided explicit gold
+  reference_resolution: 41/48 (85.4%)
+    accepted: 5/12
+    rejected: 12/12
+    unresolved: 12/12
+    revised: 12/12
+  factual_recall: 36/48 (75.0%)
+  grounding_status: 48/48 (100.0%)
+
+Guidance effect on reference resolution: +16.7 pp (95% family bootstrap +6.2 to +27.1)
