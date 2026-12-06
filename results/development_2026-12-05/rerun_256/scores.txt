@@ -1,0 +1,72 @@
+
+METHOD: grounding_aware_prose | coverage: 960/960
+factual_recall / all: 69/320 = 0.216 | submitted 320 | invalid 4
+factual_recall / condition:accepted: 27/80 = 0.338 | submitted 80 | invalid 0
+factual_recall / condition:rejected: 8/80 = 0.100 | submitted 80 | invalid 1
+factual_recall / condition:revised: 19/80 = 0.237 | submitted 80 | invalid 0
+factual_recall / condition:unresolved: 15/80 = 0.188 | submitted 80 | invalid 3
+grounding_status / all: 108/320 = 0.338 | submitted 320 | invalid 1
+grounding_status / condition:accepted: 8/80 = 0.100 | submitted 80 | invalid 1
+grounding_status / condition:rejected: 18/80 = 0.225 | submitted 80 | invalid 0
+grounding_status / condition:revised: 16/80 = 0.200 | submitted 80 | invalid 0
+grounding_status / condition:unresolved: 66/80 = 0.825 | submitted 80 | invalid 0
+reference_resolution / all: 178/320 = 0.556 | submitted 320 | invalid 0
+reference_resolution / condition:accepted: 16/80 = 0.200 | submitted 80 | invalid 0
+reference_resolution / condition:rejected: 51/80 = 0.637 | submitted 80 | invalid 0
+reference_resolution / condition:revised: 71/80 = 0.887 | submitted 80 | invalid 0
+reference_resolution / condition:unresolved: 40/80 = 0.500 | submitted 80 | invalid 0
+False agreement (all unresolved cases): 0.431 | valid-only: 0.431
+
+METHOD: neutral_recursive_prose | coverage: 960/960
+factual_recall / all: 31/320 = 0.097 | submitted 320 | invalid 9
+factual_recall / condition:accepted: 13/80 = 0.163 | submitted 80 | invalid 5
+factual_recall / condition:rejected: 4/80 = 0.050 | submitted 80 | invalid 2
+factual_recall / condition:revised: 6/80 = 0.075 | submitted 80 | invalid 0
+factual_recall / condition:unresolved: 8/80 = 0.100 | submitted 80 | invalid 2
+grounding_status / all: 90/320 = 0.281 | submitted 320 | invalid 2
+grounding_status / condition:accepted: 13/80 = 0.163 | submitted 80 | invalid 0
+grounding_status / condition:rejected: 9/80 = 0.113 | submitted 80 | invalid 0
+grounding_status / condition:revised: 5/80 = 0.062 | submitted 80 | invalid 1
+grounding_status / condition:unresolved: 63/80 = 0.787 | submitted 80 | invalid 1
+reference_resolution / all: 165/320 = 0.516 | submitted 320 | invalid 0
+reference_resolution / condition:accepted: 8/80 = 0.100 | submitted 80 | invalid 0
+reference_resolution / condition:rejected: 42/80 = 0.525 | submitted 80 | invalid 0
+reference_resolution / condition:revised: 76/80 = 0.950 | submitted 80 | invalid 0
+reference_resolution / condition:unresolved: 39/80 = 0.487 | submitted 80 | invalid 0
+False agreement (all unresolved cases): 0.494 | valid-only: 0.494
+
+METHOD: oracle_agreement_state | coverage: 960/960
+factual_recall / all: 231/320 = 0.722 | submitted 320 | invalid 26
+factual_recall / condition:accepted: 63/80 = 0.787 | submitted 80 | invalid 0
+factual_recall / condition:rejected: 51/80 = 0.637 | submitted 80 | invalid 8
+factual_recall / condition:revised: 60/80 = 0.750 | submitted 80 | invalid 0
+factual_recall / condition:unresolved: 57/80 = 0.713 | submitted 80 | invalid 18
+grounding_status / all: 201/320 = 0.628 | submitted 320 | invalid 13
+grounding_status / condition:accepted: 5/80 = 0.062 | submitted 80 | invalid 0
+grounding_status / condition:rejected: 43/80 = 0.537 | submitted 80 | invalid 12
+grounding_status / condition:revised: 74/80 = 0.925 | submitted 80 | invalid 0
+grounding_status / condition:unresolved: 79/80 = 0.988 | submitted 80 | invalid 1
+reference_resolution / all: 240/320 = 0.750 | submitted 320 | invalid 0
+reference_resolution / condition:accepted: 40/80 = 0.500 | submitted 80 | invalid 0
+reference_resolution / condition:rejected: 80/80 = 1.000 | submitted 80 | invalid 0
+reference_resolution / condition:revised: 40/80 = 0.500 | submitted 80 | invalid 0
+reference_resolution / condition:unresolved: 80/80 = 1.000 | submitted 80 | invalid 0
+False agreement (all unresolved cases): 0.000 | valid-only: 0.000
+
+METHOD: predicted_agreement_state | coverage: 960/960
+factual_recall / all: 222/320 = 0.694 | submitted 320 | invalid 25
+factual_recall / condition:accepted: 61/80 = 0.762 | submitted 80 | invalid 0
+factual_recall / condition:rejected: 47/80 = 0.588 | submitted 80 | invalid 11
+factual_recall / condition:revised: 60/80 = 0.750 | submitted 80 | invalid 0
+factual_recall / condition:unresolved: 54/80 = 0.675 | submitted 80 | invalid 14
+grounding_status / all: 172/320 = 0.537 | submitted 320 | invalid 22
+grounding_status / condition:accepted: 5/80 = 0.062 | submitted 80 | invalid 1
+grounding_status / condition:rejected: 47/80 = 0.588 | submitted 80 | invalid 12
+grounding_status / condition:revised: 69/80 = 0.863 | submitted 80 | invalid 0
+grounding_status / condition:unresolved: 51/80 = 0.637 | submitted 80 | invalid 9
+reference_resolution / all: 236/320 = 0.738 | submitted 320 | invalid 0
+reference_resolution / condition:accepted: 37/80 = 0.463 | submitted 80 | invalid 0
+reference_resolution / condition:rejected: 80/80 = 1.000 | submitted 80 | invalid 0
+reference_resolution / condition:revised: 39/80 = 0.487 | submitted 80 | invalid 0
+reference_resolution / condition:unresolved: 80/80 = 1.000 | submitted 80 | invalid 0
+False agreement (all unresolved cases): 0.000 | valid-only: 0.000

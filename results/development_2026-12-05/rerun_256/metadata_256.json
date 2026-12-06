@@ -1,0 +1,28 @@
+{
+  "budget": 256,
+  "dialogues": 320,
+  "checkpoint": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "calls": {
+    "generated_prompts": 6400,
+    "classified_pairs": 1600
+  },
+  "diagnostics": {
+    "classified_C": 1192,
+    "status_total": 1600,
+    "status_correct": 1512,
+    "gold_C_pred_C": 1192,
+    "classified_R": 168,
+    "gold_R_pred_R": 80,
+    "classified_P": 240,
+    "gold_P_pred_P": 240,
+    "gold_P_pred_R": 80,
+    "gold_C_pred_R": 8
+  },
+  "mean_memory_tokens": {
+    "neutral_recursive_prose": 63.54,
+    "grounding_aware_prose": 103.58,
+    "predicted_agreement_state": 141.51,
+    "oracle_agreement_state": 142.53
+  }
+}
