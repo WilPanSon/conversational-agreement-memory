@@ -1,0 +1,17 @@
+Earlier run: retained original referent mentions after proposal appears
+Block | eligible dialogues | prose mentions | predicted state mentions
+1 | 124 | 122 | 49
+2 | 244 | 128 | 66
+3 | 320 | 78 | 69
+4 | 320 | 4 | 69
+
+Earlier run: invalid extractor lines by first matching reason
+754: copied schema placeholder
+201: wrong number of fields
+72: proposal evidence mismatch or invalid turn order
+47: missing or nonnumeric turn
+4: speaker or status formatting
+Total: 1078
+validated rows: 202
+exact rows: 79
+validated rows with right label, entity and turns but wrong status: 80

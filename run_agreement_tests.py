@@ -1,3 +1,8 @@
+"""Colab experiment body, embedded in agreement_memory_tests.ipynb."""
+
+if __name__ == "__main__" and "GOLD_DATA" not in globals():
+    raise SystemExit("Run agreement_memory_tests.ipynb in Colab. This file is its experiment body.")
+
 import statistics
 from collections import Counter
 

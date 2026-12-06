@@ -1,0 +1,45 @@
+Sample families: dev_family_005, dev_family_014, dev_family_022, dev_family_024, dev_family_027, dev_family_028, dev_family_035, dev_family_045, dev_family_049, dev_family_054, dev_family_079, dev_family_080
+48 dialogues, 12 families, one family per domain; 144 queries per method.
+
+full_history
+reference_resolution 42/48
+  accepted: 9/12
+  rejected: 12/12
+  unresolved: 11/12
+  revised: 10/12
+  false shared referents: 1/24
+factual_recall 48/48
+grounding_status 22/48
+
+coded_gold
+reference_resolution 11/48
+  accepted: 0/12
+  rejected: 1/12
+  unresolved: 1/12
+  revised: 9/12
+  false shared referents: 22/24
+factual_recall 32/48
+grounding_status 17/48
+
+explicit_gold
+reference_resolution 33/48
+  accepted: 1/12
+  rejected: 11/12
+  unresolved: 11/12
+  revised: 10/12
+  false shared referents: 2/24
+factual_recall 45/48
+grounding_status 43/48
+
+deterministic_gold
+reference_resolution 48/48
+  accepted: 12/12
+  rejected: 12/12
+  unresolved: 12/12
+  revised: 12/12
+  false shared referents: 0/24
+factual_recall 48/48
+grounding_status 48/48
+reference_resolution explicit vs coded: +45.8 pp [family bootstrap 95% +31.2, +60.4]
+factual_recall explicit vs coded: +27.1 pp [family bootstrap 95% -2.1, +56.2]
+grounding_status explicit vs coded: +54.2 pp [family bootstrap 95% +39.6, +66.7]

@@ -1,0 +1,144 @@
+{"id": "45af3523a6af2e20c65144e6", "question_type": "factual_recall", "prediction": "Model Birch", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "factual_recall", "prediction": "Model Birch", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "005a7cc692bb148f425e204b", "question_type": "factual_recall", "prediction": "Model Birch", "prompt_tokens": 232, "method": "explicit_gold_readout"}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "factual_recall", "prediction": "Room Hickory", "prompt_tokens": 237, "method": "explicit_gold_readout"}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "factual_recall", "prediction": "Model Birch", "prompt_tokens": 233, "method": "explicit_gold_readout"}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "factual_recall", "prediction": "Room Juniper", "prompt_tokens": 237, "method": "explicit_gold_readout"}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "factual_recall", "prediction": "Room Hickory", "prompt_tokens": 236, "method": "explicit_gold_readout"}
+{"id": "df9876d1887027c22657dcc6", "question_type": "factual_recall", "prediction": "Room Hickory", "prompt_tokens": 237, "method": "explicit_gold_readout"}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "factual_recall", "prediction": "Test Unit", "prompt_tokens": 230, "method": "explicit_gold_readout"}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "factual_recall", "prediction": "Test Unit", "prompt_tokens": 232, "method": "explicit_gold_readout"}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "factual_recall", "prediction": "Test Unit", "prompt_tokens": 232, "method": "explicit_gold_readout"}
+{"id": "005a7cc692bb148f425e204b", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 241, "method": "explicit_gold_readout"}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "factual_recall", "prediction": "Test Load", "prompt_tokens": 231, "method": "explicit_gold_readout"}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 242, "method": "explicit_gold_readout"}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "factual_recall", "prediction": "Slide Timeline", "prompt_tokens": 236, "method": "explicit_gold_readout"}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 246, "method": "explicit_gold_readout"}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "factual_recall", "prediction": "Slide Timeline", "prompt_tokens": 236, "method": "explicit_gold_readout"}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 246, "method": "explicit_gold_readout"}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 245, "method": "explicit_gold_readout"}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "factual_recall", "prediction": "Folder North", "prompt_tokens": 231, "method": "explicit_gold_readout"}
+{"id": "8dd3fb02058046003298847d", "question_type": "factual_recall", "prediction": "Chart Usage", "prompt_tokens": 235, "method": "explicit_gold_readout"}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "factual_recall", "prediction": "Slide Timeline", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "factual_recall", "prediction": "Folder North", "prompt_tokens": 231, "method": "explicit_gold_readout"}
+{"id": "b14767cde3847b4751af06bd", "question_type": "factual_recall", "prediction": "Chart Usage", "prompt_tokens": 235, "method": "explicit_gold_readout"}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "factual_recall", "prediction": "Branch Copper", "prompt_tokens": 233, "method": "explicit_gold_readout"}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "factual_recall", "prediction": "Branch Copper", "prompt_tokens": 233, "method": "explicit_gold_readout"}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "factual_recall", "prediction": "Chart Usage", "prompt_tokens": 233, "method": "explicit_gold_readout"}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "factual_recall", "prediction": "Folder North", "prompt_tokens": 229, "method": "explicit_gold_readout"}
+{"id": "df9876d1887027c22657dcc6", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 246, "method": "explicit_gold_readout"}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "factual_recall", "prediction": "Slide Timeline", "prompt_tokens": 235, "method": "explicit_gold_readout"}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 239, "method": "explicit_gold_readout"}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 241, "method": "explicit_gold_readout"}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "factual_recall", "prediction": "Branch Copper", "prompt_tokens": 231, "method": "explicit_gold_readout"}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 241, "method": "explicit_gold_readout"}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "factual_recall", "prediction": "Folder North", "prompt_tokens": 230, "method": "explicit_gold_readout"}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "factual_recall", "prediction": "Chart Usage", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 240, "method": "explicit_gold_readout"}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "factual_recall", "prediction": "Branch Copper", "prompt_tokens": 233, "method": "explicit_gold_readout"}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 245, "method": "explicit_gold_readout"}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 245, "method": "explicit_gold_readout"}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 240, "method": "explicit_gold_readout"}
+{"id": "8dd3fb02058046003298847d", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 244, "method": "explicit_gold_readout"}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 240, "method": "explicit_gold_readout"}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 242, "method": "explicit_gold_readout"}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 242, "method": "explicit_gold_readout"}
+{"id": "b14767cde3847b4751af06bd", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 244, "method": "explicit_gold_readout"}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 238, "method": "explicit_gold_readout"}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 242, "method": "explicit_gold_readout"}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 244, "method": "explicit_gold_readout"}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 240, "method": "explicit_gold_readout"}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 239, "method": "explicit_gold_readout"}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 242, "method": "explicit_gold_readout"}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "factual_recall", "prediction": "Prototype Large", "prompt_tokens": 230, "method": "explicit_gold_readout"}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "factual_recall", "prediction": "Prototype Large", "prompt_tokens": 230, "method": "explicit_gold_readout"}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "factual_recall", "prediction": "Dataset Pilot", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "factual_recall", "prediction": "Dataset Pilot", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "83d011818131b1fe9efb0530", "question_type": "factual_recall", "prediction": "Prototype Large", "prompt_tokens": 228, "method": "explicit_gold_readout"}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "factual_recall", "prediction": "Dataset Pilot", "prompt_tokens": 232, "method": "explicit_gold_readout"}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 239, "method": "explicit_gold_readout"}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "factual_recall", "prediction": "Workflow Approve", "prompt_tokens": 235, "method": "explicit_gold_readout"}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "factual_recall", "prediction": "Prototype Large", "prompt_tokens": 229, "method": "explicit_gold_readout"}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 239, "method": "explicit_gold_readout"}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "factual_recall", "prediction": "Workflow Approve", "prompt_tokens": 235, "method": "explicit_gold_readout"}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "factual_recall", "prediction": "Dataset Holdout", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "factual_recall", "prediction": "Document Summary", "prompt_tokens": 231, "method": "explicit_gold_readout"}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "factual_recall", "prediction": "Document Summary", "prompt_tokens": 231, "method": "explicit_gold_readout"}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "83d011818131b1fe9efb0530", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 237, "method": "explicit_gold_readout"}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "factual_recall", "prediction": "Experiment Alpha", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "factual_recall", "prediction": "Experiment Alpha", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "factual_recall", "prediction": "Workflow Approve", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 238, "method": "explicit_gold_readout"}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 241, "method": "explicit_gold_readout"}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 244, "method": "explicit_gold_readout"}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 244, "method": "explicit_gold_readout"}
+{"id": "a942500e26ee8918fea29351", "question_type": "factual_recall", "prediction": "Workflow Approve", "prompt_tokens": 234, "method": "explicit_gold_readout"}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "factual_recall", "prediction": "Document Summary", "prompt_tokens": 229, "method": "explicit_gold_readout"}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "factual_recall", "prediction": "Document Summary", "prompt_tokens": 230, "method": "explicit_gold_readout"}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "factual_recall", "prediction": "Experiment Alpha", "prompt_tokens": 232, "method": "explicit_gold_readout"}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 240, "method": "explicit_gold_readout"}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 240, "method": "explicit_gold_readout"}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "grounding_status", "prediction": "REJECTED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "factual_recall", "prediction": "Experiment Alpha", "prompt_tokens": 233, "method": "explicit_gold_readout"}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "grounding_status", "prediction": "PENDING", "prompt_tokens": 241, "method": "explicit_gold_readout"}
+{"id": "a942500e26ee8918fea29351", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 243, "method": "explicit_gold_readout"}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "grounding_status", "prediction": "ACCEPTED", "prompt_tokens": 238, "method": "explicit_gold_readout"}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 239, "method": "explicit_gold_readout"}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "grounding_status", "prediction": "SUPERSEDED", "prompt_tokens": 242, "method": "explicit_gold_readout"}
+{"id": "45af3523a6af2e20c65144e6", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "0e3794575cadb13161fd25aa", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "005a7cc692bb148f425e204b", "question_type": "reference_resolution", "prediction": "Model Maple", "prompt_tokens": 253, "method": "explicit_gold_readout"}
+{"id": "33e8cbdd4726d9b87fe6ee71", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 258, "method": "explicit_gold_readout"}
+{"id": "c9f19b0a776c917b06d380f5", "question_type": "reference_resolution", "prediction": "Model Maple", "prompt_tokens": 254, "method": "explicit_gold_readout"}
+{"id": "562b8a82ae583da312bf7bca", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 258, "method": "explicit_gold_readout"}
+{"id": "0f19bfab8fb1f904458cffdb", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 257, "method": "explicit_gold_readout"}
+{"id": "df9876d1887027c22657dcc6", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 258, "method": "explicit_gold_readout"}
+{"id": "ce384a82338e5e9b27bfc39a", "question_type": "reference_resolution", "prediction": "Test Load", "prompt_tokens": 251, "method": "explicit_gold_readout"}
+{"id": "d8fd368d93c02c6e30361470", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 253, "method": "explicit_gold_readout"}
+{"id": "b28c6bb1771ee9490a453588", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 253, "method": "explicit_gold_readout"}
+{"id": "c7eae3e9174667f40e71b246", "question_type": "reference_resolution", "prediction": "Test Load", "prompt_tokens": 252, "method": "explicit_gold_readout"}
+{"id": "f3c2dc6036597f42385285c3", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 257, "method": "explicit_gold_readout"}
+{"id": "fbdd12c0faf0bee40f24942c", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 257, "method": "explicit_gold_readout"}
+{"id": "12ae1d1c596915f6b825fc7f", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 252, "method": "explicit_gold_readout"}
+{"id": "8dd3fb02058046003298847d", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 256, "method": "explicit_gold_readout"}
+{"id": "7c11af0dfe94c1a8c8055f77", "question_type": "reference_resolution", "prediction": "Slide Timeline", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "aec21dd0d288291295bc9eba", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 252, "method": "explicit_gold_readout"}
+{"id": "b14767cde3847b4751af06bd", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 256, "method": "explicit_gold_readout"}
+{"id": "d5dd4016fea12b8a90f8e538", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 254, "method": "explicit_gold_readout"}
+{"id": "9fb05d53ca92c24a37306ee0", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 254, "method": "explicit_gold_readout"}
+{"id": "fd4449e71e60a8e9137d2999", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 254, "method": "explicit_gold_readout"}
+{"id": "af3f8f260691aebbc521ae7e", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 250, "method": "explicit_gold_readout"}
+{"id": "fc3f8c53debdd87d44425b87", "question_type": "reference_resolution", "prediction": "Slide Methods", "prompt_tokens": 256, "method": "explicit_gold_readout"}
+{"id": "50cbb4cc5dbd62be4f7443f9", "question_type": "reference_resolution", "prediction": "Branch Indigo", "prompt_tokens": 252, "method": "explicit_gold_readout"}
+{"id": "3a0981af2aeb16689efb0871", "question_type": "reference_resolution", "prediction": "Folder South", "prompt_tokens": 251, "method": "explicit_gold_readout"}
+{"id": "4dc530fca0dd8d917479263a", "question_type": "reference_resolution", "prediction": "Chart Errors", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "1eb27866216fe98f2fbed171", "question_type": "reference_resolution", "prediction": "Branch Indigo", "prompt_tokens": 254, "method": "explicit_gold_readout"}
+{"id": "fb4e3ce9680fbc1eebd6ea9f", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 251, "method": "explicit_gold_readout"}
+{"id": "e49029310e9b95f5ae6238b0", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 251, "method": "explicit_gold_readout"}
+{"id": "70af3b2775f7ae940c09830b", "question_type": "reference_resolution", "prediction": "Dataset Holdout", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "bb149c1b24a6f6da8df446c6", "question_type": "reference_resolution", "prediction": "Dataset Holdout", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "83d011818131b1fe9efb0530", "question_type": "reference_resolution", "prediction": "Prototype Small", "prompt_tokens": 249, "method": "explicit_gold_readout"}
+{"id": "a4a88e74e9968ba9717dd2a5", "question_type": "reference_resolution", "prediction": "Dataset Holdout", "prompt_tokens": 253, "method": "explicit_gold_readout"}
+{"id": "0bb2a15040936600a0da4e3e", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 256, "method": "explicit_gold_readout"}
+{"id": "48401cf7e9235a60ca1a48a9", "question_type": "reference_resolution", "prediction": "Prototype Small", "prompt_tokens": 250, "method": "explicit_gold_readout"}
+{"id": "a3a526a6a7b5edd05c3b1d32", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 256, "method": "explicit_gold_readout"}
+{"id": "4a600cb65e60f6f0b321d0ab", "question_type": "reference_resolution", "prediction": "Dataset Holdout", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "e9bf4676eaa0ac61a5a0c76e", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 252, "method": "explicit_gold_readout"}
+{"id": "41986b0ebc09358aa59cba50", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 252, "method": "explicit_gold_readout"}
+{"id": "ef6db3c5b54d21aab447472b", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "a710aa3cac86ea79733b73b8", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "58631b83a72c96b4a2b7c01c", "question_type": "reference_resolution", "prediction": "Workflow Archive", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "a942500e26ee8918fea29351", "question_type": "reference_resolution", "prediction": "Workflow Archive", "prompt_tokens": 255, "method": "explicit_gold_readout"}
+{"id": "fd5045a39c10384fb1ed17aa", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 250, "method": "explicit_gold_readout"}
+{"id": "e694c557a5b0f175c0e0e3eb", "question_type": "reference_resolution", "prediction": "UNRESOLVED", "prompt_tokens": 251, "method": "explicit_gold_readout"}
+{"id": "16e7a01bfddb0f4c11e34943", "question_type": "reference_resolution", "prediction": "Experiment Gamma", "prompt_tokens": 253, "method": "explicit_gold_readout"}
+{"id": "26d160fd716bb313319c3ae3", "question_type": "reference_resolution", "prediction": "Experiment Gamma", "prompt_tokens": 254, "method": "explicit_gold_readout"}

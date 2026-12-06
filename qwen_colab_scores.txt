@@ -16,4 +16,5 @@ reference_resolution   condition:accepted  : 64/80 = 0.800 | coverage 80/80 | in
 reference_resolution   condition:rejected  : 75/80 = 0.938 | coverage 80/80 | invalid 0
 reference_resolution   condition:revised   : 64/80 = 0.800 | coverage 80/80 | invalid 0
 reference_resolution   condition:unresolved: 71/80 = 0.887 | coverage 80/80 | invalid 0
+False agreement rate (all no-agreement cases): 14/160 = 0.087 | missing 0
 False agreement rate (valid outputs): 14/160 = 0.087 | invalid 0

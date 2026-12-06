@@ -47,7 +47,7 @@ def main():
 
     for method, predictions in sorted(rows_by_method.items()):
         scores = defaultdict(lambda: [0, 0, 0, 0])
-        false_agreements = valid_unresolved = invalid_unresolved = 0
+        false_agreements = valid_unresolved = invalid_unresolved = missing_unresolved = total_unresolved = 0
         for key, gold in keys.items():
             record_id, question_type = key
             present = key in predictions
@@ -63,6 +63,8 @@ def main():
                 totals[3] += 1
 
             if question_type == "reference_resolution" and gold["answer"] == "UNRESOLVED":
+                total_unresolved += 1
+                missing_unresolved += not present
                 valid_unresolved += valid
                 false_agreements += valid and answer != "unresolved"
                 invalid_unresolved += invalid
@@ -73,6 +75,9 @@ def main():
             accuracy = f"{correct / present:.3f}" if present else "n/a"
             print(f"{question_type:22s} {scope:20s}: {correct}/{present} = {accuracy}"
                   f" | coverage {present}/{expected} | invalid {invalid}")
+        all_rate = f"{false_agreements / total_unresolved:.3f}" if total_unresolved else "n/a"
+        print(f"False agreement rate (all no-agreement cases): "
+              f"{false_agreements}/{total_unresolved} = {all_rate} | missing {missing_unresolved}")
         rate = f"{false_agreements / valid_unresolved:.3f}" if valid_unresolved else "n/a"
         print(f"False agreement rate (valid outputs): {false_agreements}/{valid_unresolved} = {rate}"
               f" | invalid {invalid_unresolved}")

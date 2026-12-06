@@ -6,7 +6,7 @@ def apply_events(state, events):
     by_key = {(r[0], r[1]): r.copy() for r in state}
     for label, entity, proposer, responder, status, proposal, reply in events:
         prior = by_key.get((label, entity))
-        if status == "P" and prior and prior[4] == "C":
+        if status in ("P", "R") and prior and prior[4] == "C":
             continue
         revision = "-"
         if status == "C":

@@ -16,6 +16,7 @@ reference_resolution   condition:accepted  : 6/80 = 0.075 | coverage 80/80 | inv
 reference_resolution   condition:rejected  : 5/80 = 0.062 | coverage 80/80 | invalid 0
 reference_resolution   condition:revised   : 54/80 = 0.675 | coverage 80/80 | invalid 0
 reference_resolution   condition:unresolved: 8/80 = 0.100 | coverage 80/80 | invalid 2
+False agreement rate (all no-agreement cases): 145/160 = 0.906 | missing 0
 False agreement rate (valid outputs): 145/158 = 0.918 | invalid 2
 
 METHOD: grounding_aware_prose
@@ -35,6 +36,7 @@ reference_resolution   condition:accepted  : 0/80 = 0.000 | coverage 80/80 | inv
 reference_resolution   condition:rejected  : 38/80 = 0.475 | coverage 80/80 | invalid 0
 reference_resolution   condition:revised   : 74/80 = 0.925 | coverage 80/80 | invalid 0
 reference_resolution   condition:unresolved: 34/80 = 0.425 | coverage 80/80 | invalid 0
+False agreement rate (all no-agreement cases): 88/160 = 0.550 | missing 0
 False agreement rate (valid outputs): 88/160 = 0.550 | invalid 0
 
 METHOD: predicted_agreement_state
@@ -54,4 +56,5 @@ reference_resolution   condition:accepted  : 18/80 = 0.225 | coverage 80/80 | in
 reference_resolution   condition:rejected  : 67/80 = 0.838 | coverage 80/80 | invalid 2
 reference_resolution   condition:revised   : 21/80 = 0.263 | coverage 80/80 | invalid 3
 reference_resolution   condition:unresolved: 69/80 = 0.863 | coverage 80/80 | invalid 2
+False agreement rate (all no-agreement cases): 20/160 = 0.125 | missing 0
 False agreement rate (valid outputs): 20/156 = 0.128 | invalid 4
